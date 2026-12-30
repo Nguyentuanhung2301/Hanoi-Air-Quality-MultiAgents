@@ -9,6 +9,7 @@ python-dotenv==0.21.0
 # Data processing
 numpy==1.26.4
 pandas==2.2.3
+pyarrow==19.0.1
 
 # Machine Learning
 scikit-learn==1.6.1
