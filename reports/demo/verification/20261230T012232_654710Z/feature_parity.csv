@@ -1,0 +1,121 @@
+﻿station,origin,horizon,input,max_abs_delta,pass
+giai_phong,2026-11-16 01:00:00+00:00,1,ML (39 features),1.4921397450962104e-13,True
+giai_phong,2026-11-16 01:00:00+00:00,1,lstm (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,1,itransformer (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,1,gru (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,3,ML (39 features),1.4921397450962104e-13,True
+giai_phong,2026-11-16 01:00:00+00:00,3,lstm (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,3,itransformer (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,3,gru (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,6,ML (39 features),1.4921397450962104e-13,True
+giai_phong,2026-11-16 01:00:00+00:00,6,lstm (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,6,itransformer (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,6,gru (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,12,ML (39 features),1.4921397450962104e-13,True
+giai_phong,2026-11-16 01:00:00+00:00,12,lstm (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,12,itransformer (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,12,gru (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,24,ML (39 features),1.4921397450962104e-13,True
+giai_phong,2026-11-16 01:00:00+00:00,24,lstm (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,24,itransformer (24×24),0.0,True
+giai_phong,2026-11-16 01:00:00+00:00,24,gru (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,1,ML (39 features),6.750155989720952e-14,True
+giai_phong,2026-10-26 02:00:00+00:00,1,lstm (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,1,itransformer (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,1,gru (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,3,ML (39 features),6.750155989720952e-14,True
+giai_phong,2026-10-26 02:00:00+00:00,3,lstm (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,3,itransformer (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,3,gru (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,6,ML (39 features),6.750155989720952e-14,True
+giai_phong,2026-10-26 02:00:00+00:00,6,lstm (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,6,itransformer (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,6,gru (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,12,ML (39 features),6.750155989720952e-14,True
+giai_phong,2026-10-26 02:00:00+00:00,12,lstm (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,12,itransformer (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,12,gru (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,24,ML (39 features),6.750155989720952e-14,True
+giai_phong,2026-10-26 02:00:00+00:00,24,lstm (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,24,itransformer (24×24),0.0,True
+giai_phong,2026-10-26 02:00:00+00:00,24,gru (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,1,ML (39 features),7.105427357601002e-14,True
+giai_phong,2026-10-09 00:00:00+00:00,1,lstm (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,1,itransformer (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,1,gru (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,3,ML (39 features),7.105427357601002e-14,True
+giai_phong,2026-10-09 00:00:00+00:00,3,lstm (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,3,itransformer (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,3,gru (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,6,ML (39 features),7.105427357601002e-14,True
+giai_phong,2026-10-09 00:00:00+00:00,6,lstm (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,6,itransformer (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,6,gru (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,12,ML (39 features),7.105427357601002e-14,True
+giai_phong,2026-10-09 00:00:00+00:00,12,lstm (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,12,itransformer (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,12,gru (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,24,ML (39 features),7.105427357601002e-14,True
+giai_phong,2026-10-09 00:00:00+00:00,24,lstm (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,24,itransformer (24×24),0.0,True
+giai_phong,2026-10-09 00:00:00+00:00,24,gru (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,1,ML (39 features),1.092459456231154e-12,True
+nhan_chinh,2026-12-23 12:00:00+00:00,1,lstm (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,1,itransformer (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,1,gru (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,3,ML (39 features),1.092459456231154e-12,True
+nhan_chinh,2026-12-23 12:00:00+00:00,3,lstm (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,3,itransformer (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,3,gru (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,6,ML (39 features),1.092459456231154e-12,True
+nhan_chinh,2026-12-23 12:00:00+00:00,6,lstm (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,6,itransformer (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,6,gru (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,12,ML (39 features),1.092459456231154e-12,True
+nhan_chinh,2026-12-23 12:00:00+00:00,12,lstm (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,12,itransformer (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,12,gru (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,24,ML (39 features),1.092459456231154e-12,True
+nhan_chinh,2026-12-23 12:00:00+00:00,24,lstm (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,24,itransformer (24×24),0.0,True
+nhan_chinh,2026-12-23 12:00:00+00:00,24,gru (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,1,ML (39 features),3.268496584496461e-13,True
+nhan_chinh,2026-11-13 08:00:00+00:00,1,lstm (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,1,itransformer (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,1,gru (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,3,ML (39 features),3.268496584496461e-13,True
+nhan_chinh,2026-11-13 08:00:00+00:00,3,lstm (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,3,itransformer (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,3,gru (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,6,ML (39 features),3.268496584496461e-13,True
+nhan_chinh,2026-11-13 08:00:00+00:00,6,lstm (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,6,itransformer (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,6,gru (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,12,ML (39 features),3.268496584496461e-13,True
+nhan_chinh,2026-11-13 08:00:00+00:00,12,lstm (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,12,itransformer (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,12,gru (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,24,ML (39 features),3.268496584496461e-13,True
+nhan_chinh,2026-11-13 08:00:00+00:00,24,lstm (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,24,itransformer (24×24),0.0,True
+nhan_chinh,2026-11-13 08:00:00+00:00,24,gru (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,1,ML (39 features),3.561595462997502e-13,True
+nhan_chinh,2026-10-09 00:00:00+00:00,1,lstm (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,1,itransformer (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,1,gru (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,3,ML (39 features),3.561595462997502e-13,True
+nhan_chinh,2026-10-09 00:00:00+00:00,3,lstm (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,3,itransformer (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,3,gru (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,6,ML (39 features),3.561595462997502e-13,True
+nhan_chinh,2026-10-09 00:00:00+00:00,6,lstm (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,6,itransformer (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,6,gru (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,12,ML (39 features),3.561595462997502e-13,True
+nhan_chinh,2026-10-09 00:00:00+00:00,12,lstm (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,12,itransformer (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,12,gru (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,24,ML (39 features),3.561595462997502e-13,True
+nhan_chinh,2026-10-09 00:00:00+00:00,24,lstm (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,24,itransformer (24×24),0.0,True
+nhan_chinh,2026-10-09 00:00:00+00:00,24,gru (24×24),0.0,True

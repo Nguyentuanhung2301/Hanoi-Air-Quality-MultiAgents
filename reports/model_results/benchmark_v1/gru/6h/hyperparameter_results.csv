@@ -1,0 +1,3 @@
+﻿configuration,hidden_size,num_layers,dropout,lr,best_epoch,epochs_run,validation_RMSE,training_seconds
+RNN_01,64,1,0.1,0.001,10,17,14.280666987000313,8.020798999990802
+RNN_02,128,2,0.2,0.0005,9,16,14.29380968956825,8.949153100023977

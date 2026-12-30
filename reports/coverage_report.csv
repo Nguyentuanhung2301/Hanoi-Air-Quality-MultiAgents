@@ -1,0 +1,13 @@
+﻿station_name,variable,total_rows,missing_coverage,invalid_coverage,mean_coverage,min_coverage,below_50,below_75,below_90,coverage_100
+giai_phong,pm25,11425,0,11115,100.0,100.0,0,0,0,310
+giai_phong,pm10,11615,0,11338,100.0,100.0,0,0,0,277
+giai_phong,co,2607,0,2594,100.0,100.0,0,0,0,13
+giai_phong,no2,8200,0,8181,100.0,100.0,0,0,0,19
+giai_phong,o3,11207,0,10861,100.0,100.0,0,0,0,346
+giai_phong,so2,10891,0,10691,100.0,100.0,0,0,0,200
+nhan_chinh,pm25,12625,0,12321,100.0,100.0,0,0,0,304
+nhan_chinh,pm10,12633,0,12331,100.0,100.0,0,0,0,302
+nhan_chinh,co,7525,0,7504,100.0,100.0,0,0,0,21
+nhan_chinh,no2,10995,0,10802,100.0,100.0,0,0,0,193
+nhan_chinh,o3,12316,0,11945,100.0,100.0,0,0,0,371
+nhan_chinh,so2,12310,0,12095,100.0,100.0,0,0,0,215

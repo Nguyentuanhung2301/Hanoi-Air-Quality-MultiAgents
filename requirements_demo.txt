@@ -1,0 +1,5 @@
+# Chỉ bổ sung thư viện demo, không nâng torch/CUDA/sklearn/XGBoost đã dùng train.
+streamlit>=1.42,<2
+langgraph>=0.2.76,<2
+requests>=2.31,<3
+python-dotenv>=0.21,<2

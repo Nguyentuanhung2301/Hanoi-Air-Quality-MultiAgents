@@ -1,0 +1,11 @@
+﻿forecast_hours,split,ml_samples,dl_samples,common_samples
+1,validation,3300,3434,3209
+1,test,2630,2504,2504
+3,validation,3290,3424,3199
+3,test,2628,2502,2502
+6,validation,3274,3409,3183
+6,test,2624,2499,2499
+12,validation,3246,3381,3155
+12,test,2617,2493,2493
+24,validation,3185,3322,3094
+24,test,2615,2489,2489

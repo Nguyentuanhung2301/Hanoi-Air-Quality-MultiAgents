@@ -1,0 +1,37 @@
+
+{
+    "stations": [
+        {
+            "name": "giai_phong",
+            "display_name": "Số 1 đường Giải Phóng - ĐHBK",
+            "location_id": 4946813,
+            "latitude": 21.0052,
+            "longitude": 105.8418,
+            "timezone": "Asia/Ho_Chi_Minh",
+            "sensors": {
+                "pm25": 13502154,
+                "pm10": 13502152,
+                "co": 13502156,
+                "no2": 13502155,
+                "o3": 13502149,
+                "so2": 13502164
+            }
+        },
+        {
+            "name": "nhan_chinh",
+            "display_name": "Công viên Nhân Chính - Khuất Duy Tiến",
+            "location_id": 4946812,
+            "latitude": 21.0031,
+            "longitude": 105.7947,
+            "timezone": "Asia/Ho_Chi_Minh",
+            "sensors": {
+                "pm25": 13502151,
+                "pm10": 13502153,
+                "co": 13502163,
+                "no2": 13502162,
+                "o3": 13502148,
+                "so2": 13502157
+            }
+        }
+    ]
+}

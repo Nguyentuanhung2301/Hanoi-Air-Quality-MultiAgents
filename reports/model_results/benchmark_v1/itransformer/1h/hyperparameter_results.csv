@@ -1,0 +1,3 @@
+﻿configuration,d_model,nhead,num_layers,ff_dim,dropout,lr,best_epoch,epochs_run,validation_RMSE,training_seconds
+IT_01,64,4,2,128,0.1,0.001,10,17,6.914163901491338,14.784929599962197
+IT_02,128,4,2,256,0.2,0.0005,21,28,6.726701358083271,23.665646600013133

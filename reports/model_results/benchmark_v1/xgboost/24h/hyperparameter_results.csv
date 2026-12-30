@@ -1,0 +1,4 @@
+﻿configuration,n_estimators,max_depth,learning_rate,subsample,colsample_bytree,min_child_weight,reg_lambda,validation_RMSE,training_seconds
+XGB_01,300,4,0.05,0.8,0.8,3,1.0,14.269673960145038,0.5066249000374228
+XGB_02,500,6,0.03,0.8,0.8,3,2.0,14.684106199035284,1.3433383999508806
+XGB_03,400,8,0.05,0.9,0.9,5,3.0,15.089143616066485,2.3227860999759287

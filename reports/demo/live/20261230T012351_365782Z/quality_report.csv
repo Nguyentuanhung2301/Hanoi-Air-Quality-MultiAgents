@@ -1,0 +1,16 @@
+﻿source,variable,available_hours,expected_hours,missing_hours,coverage_percent,invalid_rows,duplicate_rows,conflict_hours,flagged_rows,latest_utc
+OpenAQ,pm25,203,240,37,84.58333333333333,0.0,0.0,0.0,0.0,2026-12-30 00:00:00+00:00
+OpenAQ,pm10,204,240,36,85.0,0.0,0.0,0.0,0.0,2026-12-30 00:00:00+00:00
+OpenAQ,co,0,240,240,0.0,0.0,0.0,0.0,0.0,
+OpenAQ,no2,0,240,240,0.0,0.0,0.0,0.0,0.0,
+OpenAQ,o3,204,240,36,85.0,0.0,0.0,0.0,0.0,2026-12-30 00:00:00+00:00
+OpenAQ,so2,12,240,228,5.0,0.0,0.0,0.0,0.0,2026-12-22 09:00:00+00:00
+Open-Meteo Forecast API / past_days,temperature_2m,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,relative_humidity_2m,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,dew_point_2m,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,precipitation,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,surface_pressure,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,cloud_cover,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,wind_speed_10m,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,wind_direction_10m,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00
+Open-Meteo Forecast API / past_days,wind_gusts_10m,240,240,0,100.0,,,,,2026-12-30 00:00:00+00:00

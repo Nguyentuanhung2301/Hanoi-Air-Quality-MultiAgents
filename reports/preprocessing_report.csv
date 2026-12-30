@@ -1,0 +1,31 @@
+﻿station_name,variable,total_rows,missing_before,missing_percent_before,missing_after,missing_percent_after,filled_values,method
+giai_phong,pm25,13080,1655,12.65,1319,10.08,336,Forward Fill (limit=3)
+giai_phong,pm10,13080,1465,11.2,1309,10.01,156,Forward Fill (limit=3)
+giai_phong,co,13080,10473,80.07,10473,80.07,0,Keep original
+giai_phong,no2,13080,4880,37.31,4880,37.31,0,Keep original
+giai_phong,o3,13080,1873,14.32,1646,12.58,227,Forward Fill (limit=3)
+giai_phong,so2,13080,2189,16.74,1828,13.98,361,Forward Fill (limit=3)
+giai_phong,temperature_2m,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,relative_humidity_2m,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,dew_point_2m,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,precipitation,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,surface_pressure,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,cloud_cover,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,wind_speed_10m,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,wind_direction_10m,13080,0,0.0,0,0.0,0,Keep original
+giai_phong,wind_gusts_10m,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,pm25,13080,455,3.48,331,2.53,124,Forward Fill (limit=3)
+nhan_chinh,pm10,13080,447,3.42,332,2.54,115,Forward Fill (limit=3)
+nhan_chinh,co,13080,5555,42.47,5555,42.47,0,Keep original
+nhan_chinh,no2,13080,2085,15.94,2085,15.94,0,Keep original
+nhan_chinh,o3,13080,764,5.84,594,4.54,170,Forward Fill (limit=3)
+nhan_chinh,so2,13080,770,5.89,585,4.47,185,Forward Fill (limit=3)
+nhan_chinh,temperature_2m,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,relative_humidity_2m,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,dew_point_2m,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,precipitation,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,surface_pressure,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,cloud_cover,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,wind_speed_10m,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,wind_direction_10m,13080,0,0.0,0,0.0,0,Keep original
+nhan_chinh,wind_gusts_10m,13080,0,0.0,0,0.0,0,Keep original
